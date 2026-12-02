@@ -1,0 +1,13 @@
+﻿Nº,Tipo,O que mudou,F1 (Negado),AUC,Recall,Precisão,Acurácia,Δ F1 vs. exp. 1,Tempo (s),Observação
+1,Linha de base,"Regressão Logística, todas as colunas e todas as linhas",0.614,0.77,0.466,0.9,0.816,0.0,0.029,
+2,Algoritmo,Algoritmo: Árvore de Decisão (profundidade máx. 5),0.517,0.629,0.397,0.742,0.768,-0.097,0.023,
+3,Algoritmo,Algoritmo: Random Forest (300 árvores),0.598,0.749,0.448,0.897,0.811,-0.016,0.505,
+4,Algoritmo,Algoritmo: Gradient Boosting (HistGradientBoosting),0.52,0.743,0.448,0.619,0.741,-0.094,0.142,
+5,Dados,Dados: removida a coluna mais importante (ver seção 6),0.114,0.535,0.069,0.333,0.665,-0.499,0.017,
+6,Dados,Dados: treino com metade das linhas (50%),0.584,0.759,0.448,0.839,0.8,-0.029,0.014,
+7,Dados,Dados: classes balanceadas por subamostragem (50% negado / 50% aprovado),0.579,0.774,0.534,0.633,0.757,-0.034,0.015,
+8,Ajuste,"Hiperparâmetros: Gradient Boosting com busca aleatória (25 combinações, CV 5 dobras)",0.49,0.712,0.414,0.6,0.73,-0.124,6.613,
+9,Ajuste,Peso das classes: Regressão Logística com class_weight='balanced',0.579,0.766,0.569,0.589,0.741,-0.035,0.019,
+10,Ajuste,Parâmetro: Random Forest com 10 árvores (era 300 no exp. 3),0.562,0.768,0.466,0.711,0.773,-0.051,0.04,
+11,Ajuste,Parâmetro: Random Forest com folha mínima de 1 linha (era 3 no exp. 3),0.577,0.764,0.483,0.718,0.778,-0.036,0.459,
+12,Ajuste,"Parâmetro: Regressão Logística com regularização muito forte, C = 0.01 (era 1.0 no exp. 1)",0.034,0.766,0.017,1.0,0.692,-0.58,0.017,

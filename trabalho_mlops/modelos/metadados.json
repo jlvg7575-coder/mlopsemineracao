@@ -1,0 +1,91 @@
+{
+  "experimento": 9,
+  "descricao": "Peso das classes: Regressão Logística com class_weight='balanced'",
+  "tarefa": "classificação binária (Negado = o empréstimo não é aprovado)",
+  "classe_positiva": "Negado",
+  "limiar": 0.5,
+  "features": [
+    "Gender",
+    "Married",
+    "Dependents",
+    "Education",
+    "Self_Employed",
+    "ApplicantIncome",
+    "CoapplicantIncome",
+    "LoanAmount",
+    "Loan_Amount_Term",
+    "Credit_History",
+    "Property_Area"
+  ],
+  "numericas": {
+    "ApplicantIncome": {
+      "min": 150.0,
+      "max": 81000.0,
+      "padrao": 3750.0,
+      "inteiro": true
+    },
+    "CoapplicantIncome": {
+      "min": 0.0,
+      "max": 33837.0,
+      "padrao": 1086.0,
+      "inteiro": false
+    },
+    "LoanAmount": {
+      "min": 9.0,
+      "max": 700.0,
+      "padrao": 126.0,
+      "inteiro": false
+    },
+    "Loan_Amount_Term": {
+      "min": 36.0,
+      "max": 480.0,
+      "padrao": 360.0,
+      "inteiro": false
+    }
+  },
+  "categoricas": {
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "Married": [
+      "No",
+      "Yes"
+    ],
+    "Dependents": [
+      "0",
+      "1",
+      "2",
+      "3+"
+    ],
+    "Education": [
+      "Graduate",
+      "Not Graduate"
+    ],
+    "Self_Employed": [
+      "No",
+      "Yes"
+    ],
+    "Credit_History": [
+      "No",
+      "Yes"
+    ],
+    "Property_Area": [
+      "Rural",
+      "Semiurban",
+      "Urban"
+    ]
+  },
+  "metricas_teste": {
+    "F1 (Negado)": 0.5789473684210527,
+    "AUC": 0.7662231876187889,
+    "Recall": 0.5689655172413793,
+    "Precisão": 0.5892857142857143,
+    "Acurácia": 0.7405405405405405
+  },
+  "tempo_treino_s": 0.019373329999979205,
+  "n_treino": 429,
+  "n_teste": 185,
+  "sklearn": "1.9.1",
+  "treinado_em": "2026-11-26 21:19:44"
+}
